@@ -1,0 +1,123 @@
+.page-footer {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  background-color: var(--dark-color);
+}
+
+.page-footer-container {
+  display: flex;
+  align-items: flex-start;
+}
+
+.page-footer-info {
+  margin-right: 120px;
+}
+
+.page-footer-logo {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: var(--light-color);
+}
+
+.page-footer-text {
+  width: 264px;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.02em;
+  color: var(--light-color);
+}
+
+.page-footer-social-title {
+  margin-bottom: 16px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.02em;
+  color: var(--white-color);
+}
+
+.page-footer-social-list {
+  gap: 16px;
+}
+
+.page-footer-social-link:hover,
+.page-footer-social-link:focus {
+  background-color: var(--success-color);
+}
+
+.page-footer-subscribe {
+  margin-left: auto;
+}
+
+.page-footer-subscribe-title {
+  margin-bottom: 16px;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  color: var(--white-color);
+}
+
+.page-footer-subscribe-form {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.page-footer-subscribe-input {
+  width: 264px;
+  height: 40px;
+  padding: 8px 16px;
+  color: var(--white-color);
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+  background-color: transparent;
+  border: 1px solid var(--white-color);
+  border-radius: 4px;
+  outline: transparent;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
+  transition-property: border-color;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.page-footer-subscribe-input::placeholder {
+  color: var(--white-color);
+}
+
+.page-footer-subscribe-input:focus {
+  border-color: var(--success-color);
+}
+
+.page-footer-subscribe-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 165px;
+  height: 40px;
+  padding: 8px 24px;
+  color: var(--white-color);
+  font-family: inherit;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  background-color: var(--primary-brand-color);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition-property: background-color;
+  transition-duration: 250ms;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.page-footer-subscribe-button:hover,
+.page-footer-subscribe-button:focus {
+  background-color: var(--success-color);
+}
+
+.page-footer-subscribe-icon {
+  margin-left: 16px;
+  fill: var(--white-color);
+}
