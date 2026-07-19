@@ -1,16 +1,20 @@
 .page-footer {
-  padding-top: 100px;
-  padding-bottom: 100px;
+  padding-top: 96px;
+  padding-bottom: 96px;
+  color: var(--light-color);
   background-color: var(--dark-color);
 }
 
 .page-footer-container {
   display: flex;
-  align-items: flex-start;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 72px;
+  text-align: center;
 }
 
 .page-footer-info {
-  margin-right: 120px;
+  margin-right: 0;
 }
 
 .page-footer-logo {
@@ -21,22 +25,25 @@
 
 .page-footer-text {
   width: 264px;
-  font-size: 16px;
-  line-height: 24px;
-  letter-spacing: 0.02em;
   color: var(--light-color);
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-align: left;
 }
 
-.page-footer-social-title {
+.page-footer-social-title,
+.page-footer-subscribe-title {
   margin-bottom: 16px;
+  color: var(--white-color);
   font-weight: 500;
   font-size: 16px;
-  line-height: 24px;
+  line-height: 1.5;
   letter-spacing: 0.02em;
-  color: var(--white-color);
 }
 
 .page-footer-social-list {
+  justify-content: center;
   gap: 16px;
 }
 
@@ -46,22 +53,14 @@
 }
 
 .page-footer-subscribe {
-  margin-left: auto;
-}
-
-.page-footer-subscribe-title {
-  margin-bottom: 16px;
-  font-weight: 500;
-  font-size: 16px;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
-  color: var(--white-color);
+  margin-left: 0;
 }
 
 .page-footer-subscribe-form {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 24px;
+  gap: 16px;
 }
 
 .page-footer-subscribe-input {
@@ -69,8 +68,9 @@
   height: 40px;
   padding: 8px 16px;
   color: var(--white-color);
+  font-family: inherit;
   font-size: 12px;
-  line-height: 1.17;
+  line-height: 2;
   letter-spacing: 0.04em;
   background-color: transparent;
   border: 1px solid var(--white-color);
@@ -120,4 +120,45 @@
 .page-footer-subscribe-icon {
   margin-left: 16px;
   fill: var(--white-color);
+}
+
+@media screen and (min-width: 768px) {
+  .page-footer-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .page-footer-info {
+    margin-right: 24px;
+  }
+
+  .page-footer-social-list {
+    justify-content: flex-start;
+  }
+
+  .page-footer-subscribe-form {
+    flex-direction: row;
+    gap: 24px;
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .page-footer {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+
+  .page-footer-container {
+    flex-wrap: nowrap;
+  }
+
+  .page-footer-info {
+    margin-right: 120px;
+  }
+
+  .page-footer-subscribe {
+    margin-left: auto;
+  }
 }

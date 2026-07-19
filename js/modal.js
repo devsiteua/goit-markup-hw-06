@@ -1,14 +1,35 @@
-(() => {
-  const refs = {
-    openModalButton: document.querySelector('[data-modal-open]'),
-    closeModalButton: document.querySelector('[data-modal-close]'),
-    modal: document.querySelector('[data-modal]'),
-  };
+const updateBodyScrollLock = () => {
+  const hasOpenOverlay = document.querySelector('.is-open');
 
-  refs.openModalButton.addEventListener('click', toggleModal);
-  refs.closeModalButton.addEventListener('click', toggleModal);
+  document.body.classList.toggle('no-scroll', Boolean(hasOpenOverlay));
+};
 
-  function toggleModal() {
-    refs.modal.classList.toggle('is-open');
-  }
-})();
+const toggleOverlay = overlay => {
+  overlay.classList.toggle('is-open');
+  updateBodyScrollLock();
+};
+
+const handleOverlay = ({
+  openButtonSelector,
+  closeButtonSelector,
+  overlaySelector,
+}) => {
+  const openButton = document.querySelector(`[${openButtonSelector}]`);
+  const closeButton = document.querySelector(`[${closeButtonSelector}]`);
+  const overlay = document.querySelector(`[${overlaySelector}]`);
+
+  openButton.addEventListener('click', () => toggleOverlay(overlay));
+  closeButton.addEventListener('click', () => toggleOverlay(overlay));
+};
+
+handleOverlay({
+  openButtonSelector: 'data-modal-open',
+  closeButtonSelector: 'data-modal-close',
+  overlaySelector: 'data-modal',
+});
+
+handleOverlay({
+  openButtonSelector: 'data-menu-open',
+  closeButtonSelector: 'data-menu-close',
+  overlaySelector: 'data-menu',
+});

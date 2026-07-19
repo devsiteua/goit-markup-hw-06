@@ -4,22 +4,24 @@
 
 .team-title {
   margin-bottom: 72px;
+  color: var(--dark-color);
   font-weight: 700;
   font-size: 36px;
   line-height: 1.11;
   letter-spacing: 0.02em;
   text-align: center;
   text-transform: capitalize;
-  color: var(--dark-color);
 }
 
 .team-list {
   display: flex;
-  gap: 24px;
+  flex-direction: column;
+  align-items: center;
+  gap: 72px;
 }
 
 .team-item {
-  width: calc((100% - 72px) / 4);
+  width: 264px;
   background-color: var(--white-color);
   border-radius: 0 0 4px 4px;
   box-shadow:
@@ -28,30 +30,52 @@
     0 1px 6px rgba(46, 47, 66, 0.08);
 }
 
+.team-image {
+  width: 264px;
+  height: 260px;
+}
+
 .team-content {
   padding: 32px 16px;
 }
 
 .team-subtitle {
   margin-bottom: 8px;
+  color: var(--dark-color);
   font-weight: 500;
   font-size: 20px;
   line-height: 1.2;
   letter-spacing: 0.02em;
-  color: var(--dark-color);
   text-align: center;
 }
 
 .team-text {
   margin-bottom: 8px;
+  color: var(--text-color);
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
-  color: var(--text-color);
   text-align: center;
 }
 
 .team-social-list {
   justify-content: center;
   gap: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .team-list {
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: stretch;
+    column-gap: 24px;
+    row-gap: 64px;
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .team-list {
+    flex-wrap: nowrap;
+    row-gap: 0;
+  }
 }

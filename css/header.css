@@ -17,23 +17,15 @@
 }
 
 .page-header-logo {
-  margin-right: 76px;
+  display: block;
+  padding-top: 16px;
+  padding-bottom: 16px;
   color: var(--dark-color);
 }
 
-.nav-list {
-  display: flex;
-  gap: 40px;
-}
-
+.nav-list,
 .contacts {
-  margin-left: auto;
-  font-style: normal;
-}
-
-.contacts-list {
-  display: flex;
-  gap: 40px;
+  display: none;
 }
 
 .nav-link {
@@ -58,12 +50,12 @@
 .nav-link-current::after {
   content: '';
   position: absolute;
-  left: 0;
   bottom: 0;
+  left: 0;
   width: 100%;
   height: 4px;
-  border-radius: 2px;
   background-color: var(--pressed-state-color);
+  border-radius: 2px;
 }
 
 .nav-link:hover,
@@ -71,13 +63,13 @@
   color: var(--pressed-state-color);
 }
 
+.contacts {
+  margin-left: auto;
+  font-style: normal;
+}
+
 .contacts-link {
   display: block;
-  padding-top: 24px;
-  padding-bottom: 24px;
-  font-size: 16px;
-  line-height: 1.5;
-  letter-spacing: 0.02em;
   color: var(--text-color);
   transition-property: color;
   transition-duration: 250ms;
@@ -87,4 +79,52 @@
 .contacts-link:hover,
 .contacts-link:focus {
   color: var(--pressed-state-color);
+}
+
+@media screen and (min-width: 768px) {
+  .page-header-logo {
+    margin-right: 120px;
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+
+  .nav-list {
+    display: flex;
+    gap: 40px;
+  }
+
+  .contacts {
+    display: block;
+  }
+
+  .contacts-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .contacts-link {
+    font-size: 12px;
+    line-height: 1.17;
+    letter-spacing: 0.04em;
+  }
+}
+
+@media screen and (min-width: 1158px) {
+  .page-header-logo {
+    margin-right: 76px;
+  }
+
+  .contacts-list {
+    flex-direction: row;
+    gap: 40px;
+  }
+
+  .contacts-link {
+    padding-top: 24px;
+    padding-bottom: 24px;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+  }
 }
